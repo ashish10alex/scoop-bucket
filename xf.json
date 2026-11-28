@@ -1,19 +1,19 @@
 {
-    "version": "0.0.14",
+    "version": "0.0.15",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ashish10alex/xf/releases/download/v0.0.14/xf_windows_amd64.zip",
+            "url": "https://github.com/ashish10alex/xf/releases/download/v0.0.15/xf_windows_amd64.zip",
             "bin": [
                 "xf.exe"
             ],
-            "hash": "7ae57bd985a5a0776432c31c2ae47f335e80ef2b7fc4c46b72ac676ec24b473c"
+            "hash": "986a80b55492daf3703efa7fd284895a714cfa1141d69cec6f69dffcf61e81ef"
         },
         "arm64": {
-            "url": "https://github.com/ashish10alex/xf/releases/download/v0.0.14/xf_windows_arm64.zip",
+            "url": "https://github.com/ashish10alex/xf/releases/download/v0.0.15/xf_windows_arm64.zip",
             "bin": [
                 "xf.exe"
             ],
-            "hash": "ceb081a063b8e82b5bfbe7fd1f425bdbccb05a2931c1e55631afa41a942c5432"
+            "hash": "6b3effe1ab8d6fd682095e7d76d44d49bfcfe5d115cdc29f507bece5a54e6f50"
         }
     },
     "homepage": "https://github.com/ashish10alex/xf",
